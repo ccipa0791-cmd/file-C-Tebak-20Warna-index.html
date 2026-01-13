@@ -1,0 +1,73 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: file:///C:/Tebak%20Warna/index.html
+Subject: Permainan Tebak Warna
+Date: Tue, 13 Jan 2026 16:02:25 +0700
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--0YTCdsyeDySsBdNskkNXSxYQTry6SnS2Xv0r79Updj----"
+
+
+------MultipartBoundary--0YTCdsyeDySsBdNskkNXSxYQTry6SnS2Xv0r79Updj----
+Content-Type: text/html
+Content-ID: <frame-FD6DE3F23C35E720669E7E780268145B@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: file:///C:/Tebak%20Warna/index.html
+
+<!DOCTYPE html><html lang=3D"id"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-6eb070c9-e241-480a-9baa-d3e6aa027773@mhtml.blink" />
+ =20
+  <title>Permainan Tebak Warna</title>
+
+ =20
+</head>
+
+<body>
+
+  <h1>Permainan Tebak Warna</h1>
+  <p>Pilih warna yang kamu tebak:</p>
+
+  <div class=3D"buttons">
+    <button>Hitam</button>
+    <button>Pink</button>
+    <button>Merah</button>
+    <button>Orange</button>
+    <button>Biru</button>
+    <button>Coklat</button>
+  </div>
+
+  <p id=3D"result" style=3D"color: black;">Silakan pilih warna!</p>
+
+  <button class=3D"reset">Main Lagi</button>
+
+ =20
+
+
+</body></html>
+------MultipartBoundary--0YTCdsyeDySsBdNskkNXSxYQTry6SnS2Xv0r79Updj----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-6eb070c9-e241-480a-9baa-d3e6aa027773@mhtml.blink
+
+@charset "utf-8";
+
+body { font-family: Arial, sans-serif; text-align: center; background-color=
+: rgb(244, 244, 244); padding-top: 60px; }
+
+h1 { margin-bottom: 10px; }
+
+p { font-size: 18px; margin-bottom: 20px; }
+
+.buttons { margin-bottom: 20px; }
+
+button { padding: 10px 18px; margin: 5px; font-size: 16px; cursor: pointer;=
+ border-radius: 6px; border: none; }
+
+button:hover { opacity: 0.85; }
+
+#result { font-size: 20px; font-weight: bold; margin-top: 15px; }
+
+.reset { margin-top: 20px; background-color: rgb(68, 68, 68); color: white;=
+ }
+------MultipartBoundary--0YTCdsyeDySsBdNskkNXSxYQTry6SnS2Xv0r79Updj------
